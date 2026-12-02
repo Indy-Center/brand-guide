@@ -72,6 +72,7 @@ Special marks are in [`special/`](../special/), one folder per occasion.
 | Special mark | When to use it |
 | --- | --- |
 | <img src="../special/pride/indy-center-pride-avatar.png" width="96" alt="The Pride mark: the tower in rainbow stripes"> **Pride** | Pride month (June), and Pride-related events at any time of year |
+| <img src="../special/holiday-lights/indy-center-holiday-lights-avatar.png" width="96" alt="The holiday lights mark: the tower strung with holiday lights"> **Holiday lights** | Around the holidays (December) |
 
 <!-- Each new special mark gets a row here: name, occasion, when to use it. -->
 

@@ -8,5 +8,6 @@ on a dark square for profile pictures.
 | Occasion | Folder |
 | --- | --- |
 | Pride | [`pride/`](pride/) |
+| Holiday lights | [`holiday-lights/`](holiday-lights/) |
 
 See [the guide](../README.md) for how to use these files.
