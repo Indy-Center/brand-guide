@@ -8,7 +8,7 @@ Indy Center wants your missions in our airspace. Partner with us and we'll
 highlight your organization, staff your operations, and work with you on what
 your members want to fly.
 
-<!-- Shared with every page in partner-program/: keep "Who we are" and "What a partnership is" the same on all five. -->
+<!-- Shared by the four community pages (not developers.md, which is written for a business): keep "Who we are" through "Who we're looking for" the same on all four. developers.md has the same "Who we are". -->
 
 ## Who we are
 
@@ -73,7 +73,7 @@ All of it is optional. Take advantage of whatever suits your community.
 - **The [partner badge](../partner/README.md)**, to show the partnership on your
   website and in your Discord.
 
-<!-- Shared with every page in partner-program/: keep from here to the end the same on all five, footnote aside. -->
+<!-- Shared by the four community pages: keep from here to the end the same on all four, footnote aside. -->
 
 ## Our Discord bot (in development)
 
