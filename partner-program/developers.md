@@ -13,7 +13,8 @@ highlight your aircraft and scenery to a community that flies every week.
 
 Indy Center is a welcoming community where flight simulation enthusiasts learn,
 enjoy and share their passion for air traffic control and aviation. On VATSIM
-we operate the Indianapolis ARTCC (ZID), home to IND, CVG, SDF, CMH, DAY and LEX.
+we operate the Indianapolis ARTCC (ZID), home to airports including IND, CVG,
+SDF, CMH, DAY and LEX.
 
 We keep it fun, we keep learning, and as a close-knit community we put
 inclusivity, respect and support first. Any VATSIM member is welcome. We

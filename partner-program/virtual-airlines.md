@@ -14,7 +14,8 @@ welcoming place to fly.
 
 Indy Center is a welcoming community where flight simulation enthusiasts learn,
 enjoy and share their passion for air traffic control and aviation. On VATSIM
-we operate the Indianapolis ARTCC (ZID), home to IND, CVG, SDF, CMH, DAY and LEX.
+we operate the Indianapolis ARTCC (ZID), home to airports including IND, CVG,
+SDF, CMH, DAY and LEX.
 
 We keep it fun, we keep learning, and as a close-knit community we put
 inclusivity, respect and support first. Any VATSIM member is welcome. We
@@ -47,8 +48,8 @@ learn, and who enjoy mentoring others, on either side of the frequency.
 ## Why fly with us
 
 ZID holds three major cargo hubs: **SDF** (UPS Worldport), **CVG** (DHL and
-Amazon Air) and **IND** (FedEx), with passenger traffic at IND, CVG, SDF and
-CMH as well. Freight runs all night and airlines fly all day, so whatever your
+Amazon Air) and **IND** (FedEx), with passenger traffic at IND, CVG, SDF,
+CMH and more. Freight runs all night and airlines fly all day, so whatever your
 schedule looks like, it has somewhere to go here.
 
 - **Group flights and tours, staffed.** Tell us when, and we'll put
