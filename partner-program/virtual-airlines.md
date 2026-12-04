@@ -78,8 +78,8 @@ All of it is optional. Take advantage of whatever suits your community.
 
 ## Our Discord bot (in development)
 
-We're building a light version of our Discord bot to add to your server. It
-will:
+We're building a light version of our Discord bot that you can add to your
+server if you'd like. It's entirely optional. It will:
 
 - **Show your members with us.** It checks who's in your Discord and gives them
   your community's role in our Discord and TeamSpeak. It only checks
