@@ -35,7 +35,7 @@ What it isn't:
 
 - **Just a recruiting drive.** We hope your members see the value in joining
   Indy Center too, but we're not only here to find controllers.
-- **A sponsorship.** Nobody pays anybody.
+- **A paid arrangement.** No money changes hands.
 - **A merger.** Your community stays your own.
 
 ## Who we're looking for

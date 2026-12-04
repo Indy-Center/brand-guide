@@ -4,8 +4,9 @@
 
 ![A Boeing 747 at a jet bridge, with ground vehicles around it](images/developers-747-jet-bridge.jpg)
 
-Indy Center wants pilots flying what you make. Partner with us and we'll
-highlight your aircraft and scenery to a community that flies every week.
+Indy Center wants pilots flying what you make. Partner with us and we'll put
+your aircraft and scenery in front of a community that flies, and buys, every
+week.
 
 <!-- Shared with every page in partner-program/: keep "Who we are" and "What a partnership is" the same on all five. -->
 
@@ -34,7 +35,7 @@ What it isn't:
 
 - **Just a recruiting drive.** We hope your members see the value in joining
   Indy Center too, but we're not only here to find controllers.
-- **A sponsorship.** Nobody pays anybody.
+- **A paid arrangement.** No money changes hands.
 - **A merger.** Your community stays your own.
 
 ## Who we're looking for
@@ -47,13 +48,16 @@ learn, and who enjoy mentoring others, on either side of the frequency.
 ## Why partner with us
 
 Our members fly every week, on the network, with ATC. They're the people who
-notice a well-made aircraft or a detailed airport.
+notice a well-made aircraft or a detailed airport, and buy it.
 
-- **Your work in front of them.** A page of your own, and a spot in our news.
-- **Events around your scenery.** Built one of our airports? We'll plan an
-  event that sends pilots there.
-- **Something just for our members.** Offer a discount code or a perk, and we'll
-  show it to them.
+- **An audience that buys.** Your products in front of active simmers, on our
+  website, in our Discord and on our social media.
+- **Sales you can count.** Your member perk brings in our members, and its
+  code shows you what the partnership is worth.
+- **Launches with traffic.** Built one of our airports, or an aircraft we fly?
+  We'll plan an event that sends pilots to it, with ATC on frequency.
+- **Your store one tap away.** Your partner page links straight to where
+  people buy.
 
 ![A Falcon business jet outside a hangar](images/developers-falcon-hangar.jpg)
 
@@ -61,9 +65,9 @@ notice a well-made aircraft or a detailed airport.
 
 All of it is optional. Take advantage of whatever suits your community.
 
-- **Member perks.** Offer our members something only they get, such as a
-  discount code. Only signed-in members see it; everyone else is invited to
-  join.
+- **Your member perk, promoted.** It's shown to every signed-in member, marked
+  on your card on the partners page, and everyone else is invited to join to
+  get it.
 - **A partner page** on [flyindycenter.com/partners](https://flyindycenter.com/partners),
   with your logo, banner, photos and links to your store.
   [See what it looks like](../guide/partners.md#what-your-page-looks-like).
@@ -76,7 +80,7 @@ All of it is optional. Take advantage of whatever suits your community.
 - **ATC for your events.** Ask our events team four weeks ahead and we'll staff
   your launch or community flight as controllers are available.
 
-<!-- Shared with every page in partner-program/: keep from here to the end the same on all five, footnote aside. -->
+<!-- Shared with every page in partner-program/: keep from here to the end the same on all five, footnote aside. The developer page alone adds two asks under "What we ask". -->
 
 ## Our Discord bot (in development)
 
@@ -97,6 +101,10 @@ server if you'd like. It's entirely optional. It will:
 - **Share our values.**
 - **Send one or more reps** to our [Discord](https://discord.indy.center), where
   they get the Partner Rep role.
+- **Offer a member perk.** Something only Indy Center members get, such as a
+  discount code.
+- **Support our events.** Sponsor some of them with free products, giveaways
+  or other promotions.
 
 That's all. If you'd like to mention us, the [partner badge](../partner/README.md)
 and [Mentioning Indy Center](../guide/partners.md#mentioning-indy-center) make
