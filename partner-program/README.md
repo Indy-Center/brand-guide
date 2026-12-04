@@ -6,11 +6,15 @@ Indy Center is a community of pilots and controllers on the VATSIM network.
 We partner with flight simulation communities that share our values, and we
 want to highlight yours.
 
-A partnership is free and not exclusive, and it asks very little of you.
-You choose the ways to work together that suit your members: a page on our
-website, your news in our Discord, ATC for your events, shared events, and
-more. Your pilots get a welcoming place to fly, with controllers glad to
-see them.
+We're looking for communities whose members get excited about simulating the
+variety of operations that make our airspace so much fun, and who love to
+learn and to mentor others. We hope your members see the value in joining
+Indy Center too, but we're not only here to find controllers.
+
+A partnership is free and asks very little of you. Everything it offers is
+optional: a page on our website, your news in our Discord, ATC for your
+events, shared events, and more. Take advantage of whatever suits your
+community.
 
 ## Pick your community
 

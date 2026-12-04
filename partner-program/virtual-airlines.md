@@ -28,15 +28,21 @@ values. We want to highlight you. Use as many or as few of the ways to work
 together below as suit your members.
 
 - **Free.** No fees in either direction.
-- **Not exclusive.** Partner with anyone else you like.
 - **Easy to end.** Either side can end it at any time.
 
 What it isn't:
 
-- **A recruiting drive.** We're not after your members as controllers. We
-  want your pilots flying in our airspace.
+- **Just a recruiting drive.** We hope your members see the value in joining
+  Indy Center too, but we're not only here to find controllers.
 - **A sponsorship.** Nobody pays anybody.
 - **A merger.** Your community stays your own.
+
+## Who we're looking for
+
+Communities whose members get excited about simulating the whole range of
+operations that make our airspace so much fun: overnight freight, airline
+rushes, general aviation, military training and more. People who love to
+learn, and who enjoy mentoring others, on either side of the frequency.
 
 ## Why fly with us
 
@@ -53,6 +59,8 @@ schedule looks like, it has somewhere to go here.
 ![A Boeing 757 in flight over farmland](images/virtual-airlines-757.jpg)
 
 ## What you get
+
+All of it is optional. Take advantage of whatever suits your community.
 
 - **ATC for your events.** Ask our events team four weeks ahead and we'll staff
   your event as controllers are available.
