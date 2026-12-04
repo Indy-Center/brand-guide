@@ -1,0 +1,103 @@
+[Partner program](README.md) › Developers
+
+# Partner program for developers
+
+![A Boeing 747 at a jet bridge, with ground vehicles around it](images/developers-747-jet-bridge.jpg)
+
+Indy Center wants pilots flying what you make. Partner with us and we'll
+highlight your aircraft and scenery to a community that flies every week.
+
+<!-- Shared with every page in partner-program/: keep "Who we are" and "What a partnership is" the same on all five. -->
+
+## Who we are
+
+Indy Center is a welcoming community where flight simulation enthusiasts learn,
+enjoy and share their passion for air traffic control and aviation. On VATSIM
+we operate the Indianapolis ARTCC (ZID), home to IND, CVG, SDF, CMH, DAY and LEX.
+
+We keep it fun, we keep learning, and as a close-knit community we put
+inclusivity, respect and support first. Any VATSIM member is welcome. We
+expect our members to be **respectful, responsible, empathetic and honest**,
+and we look for partners who are too.
+
+## What a partnership is
+
+A two-way relationship between Indy Center and a community that shares our
+values. We want to highlight you. Use as many or as few of the ways to work
+together below as suit your members.
+
+- **Free.** No fees in either direction.
+- **Not exclusive.** Partner with anyone else you like.
+- **Easy to end.** Either side can end it at any time.
+
+What it isn't:
+
+- **A recruiting drive.** We're not after your members as controllers. We
+  want your pilots flying in our airspace.
+- **A sponsorship.** Nobody pays anybody.
+- **A merger.** Your community stays your own.
+
+## Why partner with us
+
+Our members fly every week, on the network, with ATC. They're the people who
+notice a well-made aircraft or a detailed airport.
+
+- **Your work in front of them.** A page of your own, and a spot in our news.
+- **Events around your scenery.** Built one of our airports? We'll plan an
+  event that sends pilots there.
+- **Something just for our members.** Offer a discount code or a perk, and we'll
+  show it to them.
+
+![A Falcon business jet outside a hangar](images/developers-falcon-hangar.jpg)
+
+## What you get
+
+- **Member perks.** Offer our members something only they get, such as a
+  discount code. Only signed-in members see it; everyone else is invited to
+  join.
+- **A partner page** on [flyindycenter.com/partners](https://flyindycenter.com/partners),
+  with your logo, banner, photos and links to your store.
+  [See what it looks like](../guide/partners.md#what-your-page-looks-like).
+- **Cross-promotion** on our social media and at sponsored events.
+- **Joint events** that feature your aircraft or scenery.
+- **Your news in our Discord.** Your reps get the Partner Rep role and can post
+  your releases and updates.
+- **The [partner badge](../partner/README.md)**, to show the partnership on your
+  store pages and website.
+- **ATC for your events.** Ask our events team four weeks ahead and we'll staff
+  your launch or community flight as controllers are available.
+
+<!-- Shared with every page in partner-program/: keep from here to the end the same on all five, footnote aside. -->
+
+## Our Discord bot (in development)
+
+We're building a light version of our Discord bot to add to your server. It
+will:
+
+- **Show your members with us.** It checks who's in your Discord and gives them
+  your community's role in our Discord and TeamSpeak. It only checks
+  membership, and keeps nothing beyond the role.
+- **Post our ATC staffing and events** in the channels you choose.
+- **Share flight bookings.** Your pilots post their planned flights alongside
+  Indy Center members, so everyone can see who's flying where and join in.
+
+![A Challenger 650 on the ramp with a fuel truck](images/developers-cl650-ramp.jpg)
+
+## What we ask (not much)
+
+- **Share our values.**
+- **Send one or more reps** to our [Discord](https://discord.indy.center), where
+  they get the Partner Rep role.
+
+That's all. If you'd like to mention us, the [partner badge](../partner/README.md)
+and [Mentioning Indy Center](../guide/partners.md#mentioning-indy-center) make
+it easy, but it's up to you.
+
+## Getting started
+
+1. Email the ATM at [atm@flyindycenter.com](mailto:atm@flyindycenter.com).
+   Tell us about your community and what interests you.
+2. Your reps join our [Discord](https://discord.indy.center) and get the
+   Partner Rep role.
+3. Send us [what we need for your partner page](../guide/partners.md#what-to-send),
+   and we'll tell you when it's live.
