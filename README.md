@@ -32,6 +32,7 @@ Everything else is on the [Downloads](guide/downloads.md) page.
 | [Marks](guide/marks.md) | The mark, the logo and special marks, and how to use them |
 | [Color and type](guide/color-and-type.md) | Colors and fonts |
 | [Voice and writing](guide/voice.md) | How we sound, times, names and the disclaimer |
+| [Partner program](partner-program/README.md) | What partnering with Indy Center offers, for each kind of community |
 | [Partners](guide/partners.md) | Getting a partner page, and mentioning Indy Center |
 | [Events](guide/events.md) | Event banners and descriptions |
 | [Downloads](guide/downloads.md) | Every file, with a direct link |
