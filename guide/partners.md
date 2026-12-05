@@ -6,6 +6,9 @@ Partners are celebrated on the [partners page](https://flyindycenter.com/partner
 This page is for partners: how to get your page, and how to mention Indy Center on your own
 channels.
 
+**Thinking of partnering?** Start with [Partner with Indy Center](../partner-program/README.md):
+why we do it and what we do for each other, for each kind of community.
+
 ## Getting your partner page
 
 Email [atm@flyindycenter.com](mailto:atm@flyindycenter.com) with the items
