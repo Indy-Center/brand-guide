@@ -1,94 +1,83 @@
-[Partner program](README.md) › Developers
+[Partners](README.md) › Developers
 
-# Partner program for developers
+# Developers
 
 ![A Boeing 747 at a jet bridge, with ground vehicles around it](images/developers-747-jet-bridge.jpg)
 
-Indy Center wants pilots flying what you make. Partner with us and we'll put
-your aircraft and scenery in front of a community that flies, and buys, every
-week.
+You make the aircraft, scenery and tools our members fly with. We'd love to
+show them your work, and to fly it together.
 
-<!-- Written for a developer's business, so it doesn't share the community pages' sections. Keep "Who we are" the same as theirs. -->
+<!-- Written for people who make add-ons, so it doesn't share the community pages' sections. -->
 
 ## Who we are
 
-Indy Center is a welcoming community where flight simulation enthusiasts learn,
-enjoy and share their passion for air traffic control and aviation. On VATSIM
-we operate the Indianapolis ARTCC (ZID), home to airports including IND, CVG,
-SDF, CMH, DAY and LEX.
+Indy Center is a place where pilots and controllers share the hobby together.
+On VATSIM we operate the Indianapolis ARTCC (ZID), home to airports including
+IND, CVG, SDF, CMH, DAY and LEX. Our members fly in Microsoft Flight Simulator
+and X-Plane, most weeks, with live ATC.
 
-We keep it fun, we keep learning, and as a close-knit community we put
-inclusivity, respect and support first. Any VATSIM member is welcome. We
-expect our members to be **respectful, responsible, empathetic and honest**,
-and we look for partners who are too.
+## Who we'd love to hear from
 
-## What a partnership is
+- **Scenery makers** who have built an airport in ZID airspace, or would like
+  to.
+- **Makers of detailed aircraft**, the kind our members study before they fly.
+- **Makers of the tools** pilots and controllers lean on every flight.
 
-A two-way relationship between Indy Center and a developer that shares our
-values. We put your products in front of our members; you give them a reason
-to choose you.
+## Why it's worth your time
 
-- **No fees.** No money changes hands in either direction.
-- **Easy to end.** Either side can end it at any time.
+Our members are the people who notice a well-made aircraft or a carefully
+built airport, and who tell their friends about it.
 
-## Why partner with us
-
-Our members fly every week, on the network, with ATC. They're the people who
-notice a well-made aircraft or a detailed airport, and buy it.
-
-- **An audience that buys.** Your products in front of active simmers, on our
-  website, in our Discord and on our social media.
-- **Sales you can count.** Your member perk brings in our members, and its
-  code shows you what the partnership is worth.
-- **Launches with traffic.** Built one of our airports, or an aircraft we fly?
-  We'll plan an event that sends pilots to it, with ATC on frequency.
-- **Your store one tap away.** Your partner page links straight to where
-  people buy.
+- **Pilots who will fly what you make**, on the network, the week it comes
+  out.
+- **Events built around your work.** Built one of our airports, or an aircraft
+  we fly? We'll plan an evening that sends pilots to it, with ATC online.
+- **Word of mouth that lasts.** Your work stays on our website and comes up
+  in our Discord long after release day.
 
 ![A Falcon business jet outside a hangar](images/developers-falcon-hangar.jpg)
 
-## What you get
+## What we do for you
 
-All of it is optional. Use whatever suits your business.
-
-- **Your member perk, promoted.** It's shown to every signed-in member, marked
-  on your card on the partners page, and everyone else is invited to join to
-  get it.
-- **A partner page** on [flyindycenter.com/partners](https://flyindycenter.com/partners),
-  with your logo, banner, photos and links to your store.
+- **Your own page** on [flyindycenter.com/partners](https://flyindycenter.com/partners),
+  with your logo, banner, photos and links to where people can get your work.
   [See what it looks like](../guide/partners.md#what-your-page-looks-like).
-- **Cross-promotion** on our social media and at sponsored events.
-- **Events that feature your products**, planned together.
-- **Your releases in our Discord.** Your contacts get the Partner Rep role and
-  can post your releases and updates.
-- **The [partner badge](../partner/README.md)**, to show the partnership on your
-  store pages and website.
-- **ATC for your launches.** Ask our events team four weeks ahead and we'll
-  staff your launch event as controllers are available.
-- **Our events in your Discord.** If you run a Discord for your customers, our
-  Discord bot, now in development, can post our events and ATC staffing there.
-
-![A Challenger 650 on the ramp with a fuel truck](images/developers-cl650-ramp.jpg)
+- **Posts in our Discord and newsletter** when you join, and when you release
+  something.
+- **Shared events** that feature what you've made, planned together.
+- **The [partner badge](../partner/README.md)**, if you'd like to show the
+  partnership on your website or store pages.
 
 ## What we ask
 
-- **Share our values.**
-- **Offer a member perk.** Something only Indy Center members get, such as a
-  discount code.
-- **Support our events.** Sponsor some of them with free products, giveaways
-  or other promotions.
-- **Name a contact or two.** They join our [Discord](https://discord.indy.center)
-  and get the Partner Rep role.
+- **Something for our members.** A discount is the usual thing. It shows on
+  your page to signed-in members only.
+- **A contact or two** in our [Discord](https://discord.indy.center), to tell
+  us what you're working on.
 
-If you'd like to mention us, the [partner badge](../partner/README.md) and
-[Mentioning Indy Center](../guide/partners.md#mentioning-indy-center) make it
-easy.
+That's all. If you'd ever like to offer a prize for one of our events, we'd
+be glad to have it, but we don't expect it.
+
+Everything about your work stays on our website, Discord and newsletter. We
+keep it off the network itself, so the flying stays realistic.
+
+![A Challenger 650 on the ramp with a fuel truck](images/developers-cl650-ramp.jpg)
+
+## Being good to each other
+
+We expect our members to be respectful, responsible, empathetic and honest,
+and we look for friends who feel the same. Nothing here is exclusive. If it
+ever stops working for either of us, we part quietly.
 
 ## Getting started
 
-1. Email the ATM at [atm@flyindycenter.com](mailto:atm@flyindycenter.com).
-   Tell us about your products and what interests you.
-2. Your contacts join our [Discord](https://discord.indy.center) and get the
-   Partner Rep role.
-3. Send us [what we need for your partner page](../guide/partners.md#what-to-send),
+We may have reached out to you first. If not, and you think we'd get along,
+we'd like to hear from you.
+
+1. Say hello in our [Discord](https://discord.indy.center), or email our Air
+   Traffic Manager, the volunteer who looks after the community, at
+   [atm@flyindycenter.com](mailto:atm@flyindycenter.com). Tell us what you
+   make.
+2. Your contacts join our Discord.
+3. Send us [what we need for your page](../guide/partners.md#what-to-send),
    and we'll tell you when it's live.
